@@ -41,7 +41,7 @@ create-design-md/SKILL.md
 ## Usage Examples
 
 ```text
-Create a DESIGN.md for rental-user by reading Tailwind config, global CSS, and main React components.
+Create a DESIGN.md for example-project by reading Tailwind config, global CSS, and main React components.
 ```
 
 ```text
